@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Research RAGChat</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Research RAGChat</h1>
+      <p>Upload a research paper (PDF) and ask questions about it.</p>
+    </header>
+
+    <section class="card">
+      <div class="row">
+        <input type="file" id="file-input" accept="application/pdf,.pdf" />
+        <button id="upload-btn" type="button">Upload paper</button>
+        <button id="sample-btn" type="button" class="secondary">Try sample paper</button>
+      </div>
+      <p id="status" class="status">No paper loaded yet.</p>
+    </section>
+
+    <section class="card">
+      <div id="messages" class="messages">
+        <div class="msg bot">
+          Hi! Upload a paper (or try the sample) and ask me anything about it.
+        </div>
+      </div>
+      <form id="chat-form" class="chat-form">
+        <input type="text" id="question" placeholder="Ask a question about the paper..."
+               autocomplete="off" maxlength="1000" disabled />
+        <button type="submit" id="send-btn" disabled>Send</button>
+      </form>
+    </section>
+
+    <footer>Answers come only from the uploaded paper. Always double-check important facts.</footer>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>

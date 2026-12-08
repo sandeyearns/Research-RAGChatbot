@@ -1,0 +1,9 @@
+.env
+.git
+.gitignore
+data
+.cache
+venv
+__pycache__
+*.pyc
+*.ipynb
